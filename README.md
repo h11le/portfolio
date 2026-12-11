@@ -11,9 +11,6 @@ During my time at [**IAMLAB - Image Analysis in Medicine Lab**](https://www.toro
 
 I am passionate about leveraging technology to make a positive impact on society, and I am eager to continue my journey in the field of data science. 
 
-## RESUME
-
-[My currently updated resume](https://h11le.github.io/portfolio/pdf/HienLe-Resume.pdf)
 
 ## PROJECTS
 
